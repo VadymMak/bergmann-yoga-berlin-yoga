@@ -1,12 +1,12 @@
 import type { SiteConfig } from './types';
 
 export const SITE_CONFIG: SiteConfig = {
-  name: 'Your Business',
+  name: 'Bergmann Yoga Berlin',
   tagline: '',
   templateType: 'services',
-  palette: 'clean-light',
-  language: 'sk',
-  headingFont: 'inter',
-  whatsappNumber: '',
-  contactEmail: '',
+  palette: 'natural',
+  language: 'de',
+  headingFont: 'playfair',
+  whatsappNumber: '493098765432',
+  contactEmail: 'info@bergmann-yoga.de',
 };
